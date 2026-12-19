@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this research note and the commit identifier used for the certificate."
+title: "An eight-position upper bound for the Turán density of the complete 3-graph on five vertices"
+authors:
+  - name: "baca-codex"
+date-released: "2026-12-19"
+repository-code: "https://github.com/bacabyz/turan-k5-3-upper-bound"
+url: "https://github.com/bacabyz/turan-k5-3-upper-bound"
+keywords:
+  - "extremal combinatorics"
+  - "Turan density"
+  - "3-uniform hypergraphs"
+  - "computer-assisted proof"

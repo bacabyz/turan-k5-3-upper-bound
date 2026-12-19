@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.exe
+*.o
+*.tmp
+/stage/
+/replay-*/
+/build/
+.DS_Store
+Thumbs.db
